@@ -1,0 +1,2 @@
+# Keep committed test reports out of GitHub language statistics
+reports/** linguist-generated
